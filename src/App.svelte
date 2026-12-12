@@ -2,7 +2,7 @@
   import Mascot from './components/Mascot.svelte';
   import Lesson from './components/Lesson.svelte';
 
-  const portfolio = 'https://laura-m-stack.github.io/laura-portfolio/';
+  const sitio = 'https://laura-moyano-web.pages.dev/?utm_source=demo&utm_medium=pie&utm_campaign=pipa';
 
   const steps = [
     { tone: 'lilac', title: 'Mira y cuenta', text: 'Cada pregunta muestra estrellas y bolitas para contar con los ojos y con el dedo.' },
@@ -22,7 +22,7 @@
 
 <div class="demo" role="note">
   Sitio de demostración: Pipa es una app ficticia. Diseño y desarrollo:
-  <a href={portfolio} target="_blank" rel="noopener noreferrer">Laura Moyano</a>
+  <a href={sitio} target="_blank" rel="noopener noreferrer">Laura Moyano</a>
 </div>
 
 <header class="header">
@@ -101,6 +101,6 @@
 <footer class="footer">
   <div class="container footer__inner">
     <p class="footer__name">Pipa</p>
-    <p class="footer__small">Sitio de demostración. Pipa es una app ficticia. Diseño y desarrollo: Laura Moyano.</p>
+    <p class="footer__small">Sitio de demostración. Pipa es una app ficticia. Diseño y desarrollo: <a href={sitio} target="_blank" rel="noopener noreferrer">Laura Moyano</a>.</p>
   </div>
 </footer>
